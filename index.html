@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official portfolio of Bibek Kushwaha, B.E. Computer Science and Engineering student at KPRIET.">
+<meta name="theme-color" content="#0b1020">
+<title>Bibek Kushwaha | Student Developer</title>
+<style>
+:root{--bg:#0b1020;--panel:#111a2e;--panel2:#151f36;--text:#edf3ff;--muted:#aab6cc;--accent:#73e0c1;--accent2:#83a8ff;--line:#293650}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1b3150 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:5;background:#0b1020df;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.navin{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--accent)}
+.hero{padding:100px 0 85px;display:grid;grid-template-columns:1.4fr .8fr;gap:50px;align-items:center;min-height:590px}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.15em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.8rem,7vw,5.2rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0}h1 span{color:var(--accent)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;font-weight:700;border:1px solid var(--line);transition:.2s}
+.btn.primary{background:var(--accent);color:#08131b;border-color:var(--accent)}.btn:hover{transform:translateY(-2px);border-color:var(--accent)}
+.hero-card{background:linear-gradient(145deg,#172741,#10182a);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 25px 70px #0005;position:relative;overflow:hidden}.portrait-wrap{position:relative;margin:-2px -2px 20px;border-radius:16px;overflow:hidden;aspect-ratio:4/4.2;background:#243b67}.portrait-wrap img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 28%}.portrait-wrap:after{content:'';position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#10182a99);pointer-events:none}.portrait-label{position:absolute;z-index:1;left:15px;bottom:13px;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;font-weight:750;text-shadow:0 2px 8px #0008}
+.avatar{width:82px;height:82px;border-radius:22px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#0b1421;font-size:2rem;font-weight:900;margin-bottom:20px}
+.hero-card h3{margin:0 0 6px}.hero-card p{margin:0;color:var(--muted)}.quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.quick div{background:#0c1425;border-radius:12px;padding:13px}.quick strong{display:block;color:var(--accent);font-size:1.15rem}.quick small{color:var(--muted)}
+section{padding:68px 0;scroll-margin-top:70px}.section-head{margin-bottom:28px}.section-head .eyebrow{margin-bottom:7px}h2{font-size:2rem;letter-spacing:-.03em;margin:0}.section-head p{color:var(--muted);margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:23px}.card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0}.meta{font-size:.85rem;color:var(--accent);font-weight:650;margin-bottom:8px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.tag{font-size:.78rem;color:#cbd7eb;border:1px solid #34435f;border-radius:99px;padding:4px 10px}
+.project{display:flex;flex-direction:column;min-height:220px}.project .project-link{margin-top:auto;padding-top:18px;color:var(--accent);font-weight:700}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skillbox{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:20px}.skillbox h3{margin:0 0 12px}.skillbox p{margin:0;color:var(--muted)}
+.timeline{border-left:1px solid #425271;margin-left:8px;padding-left:24px;display:grid;gap:23px}.timeline-item{position:relative}.timeline-item:before{content:"";position:absolute;left:-30px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px #73e0c120}.timeline-item h3{margin:0}.timeline-item p{margin:3px 0;color:var(--muted)}
+.certlist{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cert{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 15px;color:#dce6f6}.cert span{display:block;color:var(--muted);font-size:.82rem}
+.contact{background:linear-gradient(130deg,#14283a,#121b31);border:1px solid var(--line);border-radius:20px;padding:32px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact p{color:var(--muted);margin-bottom:0}
+footer{padding:30px 0;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.navlinks{gap:12px;font-size:.8rem}.hero{grid-template-columns:1fr;padding:75px 0 55px;gap:30px}.grid,.skills,.certlist{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}section{padding:52px 0}}
+@media(max-width:480px){.navlinks a:nth-child(2),.navlinks a:nth-child(4){display:none}.navin{height:60px}.hero{min-height:auto}h2{font-size:1.7rem}}
+
+/* Motion and live GitHub section */
+@keyframes riseIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes softGlow{0%,100%{box-shadow:0 0 0 rgba(115,224,193,0)}50%{box-shadow:0 0 28px rgba(115,224,193,.12)}}
+.card,.skillbox,.hero-card{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.card:hover,.skillbox:hover{transform:translateY(-7px);border-color:#73e0c1;box-shadow:0 18px 40px #0004}
+.project{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.75,.25,1),border-color .25s ease,box-shadow .25s ease}
+.project.is-visible{opacity:1;transform:translateY(0)}
+.project:nth-child(2){transition-delay:.07s}.project:nth-child(3){transition-delay:.14s}.project:nth-child(4){transition-delay:.21s}.project:nth-child(5){transition-delay:.28s}
+.btn{position:relative;overflow:hidden}.btn:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 25%,#ffffff30 50%,transparent 75%);transform:translateX(-130%);transition:transform .55s}
+.btn:hover:after{transform:translateX(130%)}
+.github-panel{background:linear-gradient(145deg,#121e34,#0d1729);border:1px solid var(--line);border-radius:18px;padding:22px}
+.github-top{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:18px}
+.github-status{font-size:.82rem;color:var(--muted)}.github-status strong{color:var(--accent)}
+.repo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.repo-card{padding:17px;border:1px solid var(--line);border-radius:12px;background:#0b1425;transition:.25s}
+.repo-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.repo-card h3{font-size:1rem;margin:0 0 7px;overflow-wrap:anywhere}.repo-card p{font-size:.88rem;color:var(--muted);margin:0 0 13px}
+.repo-meta{display:flex;gap:15px;flex-wrap:wrap;color:#b9c8dc;font-size:.78rem}.repo-meta span{display:flex;align-items:center;gap:5px}
+.repo-link{display:inline-block;color:var(--accent);font-weight:700;font-size:.86rem;margin-top:12px}
+.repo-empty{color:var(--muted);padding:18px 0}.resume-cta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+@media(max-width:650px){.repo-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.project{opacity:1;transform:none}}
+
+</style>
+</head>
+<body>
+<nav><div class="wrap navin"><a class="brand" href="#home">BIBEK<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#github">GitHub</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+<main id="home" class="wrap">
+<header class="hero">
+<div>
+<div class="eyebrow">B.E. Computer Science &amp; Engineering · KPRIET</div>
+<h1>Bibek <span>Kushwaha</span></h1>
+<p class="lead">I’m Bibek — a first-year Computer Science and Engineering student who enjoys turning curiosity into code, prototypes, and practical projects. Currently learning, building, and growing one project at a time.</p>
+<div class="actions">
+<a class="btn primary" href="#projects">Explore my work ↓</a>
+<a class="btn" href="mailto:bibekkushwaha9898@gmail.com">Contact me</a>
+<a class="btn" href="resume.pdf" download>↓ Download resume</a>
+</div>
+</div>
+<aside class="hero-card">
+<div class="portrait-wrap"><img src="bibek-profile.webp" alt="Portrait of Bibek Kushwaha"><span class="portrait-label">Student Developer · KPRIET</span></div>
+<h3>Building my future in tech</h3>
+<p>Learning by building, experimenting, and collaborating.</p>
+<div class="quick">
+<div><strong>1st Year</strong><small>B.E. CSE</small></div>
+<div><strong>KPRIET</strong><small>Coimbatore, India</small></div>
+</div>
+<div class="tags"><span class="tag">C</span><span class="tag">Python</span><span class="tag">Java</span><span class="tag">Web basics</span></div>
+</aside>
+</header>
+
+<section id="about">
+<div class="section-head"><div class="eyebrow">A little about me</div><h2>Curious mind. Growing skill set.</h2></div>
+<div class="card"><p>I'm pursuing a Bachelor of Engineering in Computer Science and Engineering at KPR Institute of Engineering and Technology. I enjoy learning how software and hardware work, turning ideas into small working projects, and improving through hands-on practice. My experience so far includes C programming, basic web development, academic projects, and hackathon prototyping. I'm keen to keep strengthening my fundamentals and contribute to meaningful projects.</p></div>
+</section>
+
+<section id="projects">
+<div class="section-head"><div class="eyebrow">What I've worked on</div><h2>Selected projects</h2><p>A mix of programming, web, and hands-on engineering work.</p></div>
+<div class="grid">
+<article class="card project"><div class="meta">C Programming · GitHub</div><h3>Employee Payroll & Attendance Management System</h3><p>A C-based application to manage employee details, attendance, salary calculations, allowances, deductions, and payslip generation.</p><div class="tags"><span class="tag">C</span><span class="tag">Structures</span><span class="tag">Arrays</span><span class="tag">Functions</span></div><a class="project-link" href="https://github.com/bibekkushwaha71/Employee-Payroll-and-Attendance-Management-System" target="_blank" rel="noopener">View repository ↗</a></article>
+<article class="card project"><div class="meta">C Programming · GitHub</div><h3>Student Record Management System</h3><p>A menu-driven C project for student registration, marks calculation, attendance tracking, report-card generation, and file handling.</p><div class="tags"><span class="tag">C</span><span class="tag">File handling</span><span class="tag">Arrays</span></div><a class="project-link" href="https://github.com/bibekkushwaha71/Student-Record-Management-System" target="_blank" rel="noopener">View repository ↗</a></article>
+<article class="card project"><div class="meta">FUSION Hackathon · Hardware</div><h3>Footstep-to-Electricity Generation System</h3><p>Built a prototype exploring how kinetic energy from footsteps can be converted into electrical energy, with circuit assembly, component integration, and testing.</p><div class="tags"><span class="tag">Arduino</span><span class="tag">Electronics</span><span class="tag">Energy</span></div></article>
+<article class="card project"><div class="meta">Hackathon · Web Platform</div><h3>Smart Academic Student Monitoring System</h3><p>Collaborated on a web-based concept to track student progress, attendance, and academic performance, with a focus on early support and timely alerts.</p><div class="tags"><span class="tag">HTML</span><span class="tag">Web development</span><span class="tag">Teamwork</span></div></article>
+<article class="card project"><div class="meta">Practical / Academic Project</div><h3>Multi-Stage Water Filtration System</h3><p>Designed and assembled a multi-stage water filtration system using sequential filtration stages, including component arrangement, testing, observation, and presentation.</p><div class="tags"><span class="tag">Prototyping</span><span class="tag">Engineering</span><span class="tag">Problem solving</span></div></article>
+</div>
+</section>
+
+<section id="github">
+<div class="section-head"><div class="eyebrow">From my GitHub</div><h2>Latest repositories</h2><p>Live projects pulled from my public GitHub profile.</p></div>
+<div class="github-panel">
+  <div class="github-top">
+    <div class="github-status" id="github-status" aria-live="polite">Connecting to GitHub…</div>
+    <a class="btn" href="https://github.com/bibekkushwaha71" target="_blank" rel="noopener">View GitHub profile ↗</a>
+  </div>
+  <div class="repo-grid" id="repo-grid">
+    <div class="repo-empty">Loading public repositories…</div>
+  </div>
+</div>
+</section>
+
+<section id="skills">
+<div class="section-head"><div class="eyebrow">My toolkit</div><h2>Technical skills</h2><p>Foundational skills I'm practising and developing.</p></div>
+<div class="skills">
+<div class="skillbox"><h3>Programming</h3><p>C (Basic), Python (Basic), Java (Basic), SQL (Basic)</p></div>
+<div class="skillbox"><h3>Web</h3><p>HTML (Basic), web development fundamentals</p></div>
+<div class="skillbox"><h3>Computer concepts</h3><p>Operating Systems, computer fundamentals, software and hardware basics</p></div>
+<div class="skillbox"><h3>Problem solving</h3><p>Basic algorithms, logical thinking, debugging fundamentals</p></div>
+<div class="skillbox"><h3>Tools & learning</h3><p>GitHub, MATLAB, ANSYS, introductory cybersecurity</p></div>
+<div class="skillbox"><h3>Currently learning</h3><p>C programming, programming logic, databases, and core computer science concepts</p></div>
+</div>
+</section>
+
+<section id="education">
+<div class="section-head"><div class="eyebrow">My academic path</div><h2>Education & activities</h2></div>
+<div class="timeline">
+<div class="timeline-item"><h3>KPR Institute of Engineering and Technology (KPRIET)</h3><p>B.E. Computer Science and Engineering · 1st Year, 1st Semester · 2026–Present</p><p>Coimbatore, India</p></div>
+<div class="timeline-item"><h3>National Infotech College</h3><p>Higher Secondary Education (+2), Science · 89%</p><p>Birgunj, Nepal</p></div>
+<div class="timeline-item"><h3>Shree Surjee Devi Secondary School</h3><p>Secondary Education (SEE) · 92.25%</p><p>Birgunj, Nepal</p></div>
+</div>
+<div style="height:28px"></div>
+<div class="section-head"><div class="eyebrow">Learning beyond class</div><h2>Certifications & participation</h2></div>
+<div class="certlist">
+<div class="cert">Introduction to Generative AI <span>Simplilearn (Powered by Google Cloud)</span></div>
+<div class="cert">GitHub Tutorial <span>IBM SkillsBuild</span></div>
+<div class="cert">Web Development Basics <span>IBM</span></div>
+<div class="cert">Optimization Onramp <span>MATLAB</span></div>
+<div class="cert">Machine Learning <span>MATLAB</span></div>
+<div class="cert">Introduction to Cybersecurity <span>Cisco</span></div>
+<div class="cert">Electromechanical Motion Systems <span>ANSYS</span></div>
+<div class="cert">Structural Dynamics & 3D Conduction <span>ANSYS</span></div>
+</div>
+<div class="tags" style="margin-top:18px"><span class="tag">FUSION Hackathon</span><span class="tag">Hackathon – Web Platform</span><span class="tag">Project Expo 2026</span><span class="tag">Hands-Only CPR</span></div>
+</section>
+
+<section id="contact">
+<div class="contact"><div><div class="eyebrow">Let's connect</div><h2>Have an idea or opportunity?</h2><p>I'm always interested in learning, collaborating, and connecting with fellow students and developers.</p><p><strong>Email:</strong> bibekkushwaha9898@gmail.com</p></div><div class="actions">
+<a class="btn primary" href="mailto:bibekkushwaha9898@gmail.com">Email me ↗</a>
+<a class="btn" href="https://github.com/bibekkushwaha71" target="_blank" rel="noopener">GitHub ↗</a>
+<a class="btn" href="https://www.linkedin.com/in/bibek-kushwaha71" target="_blank" rel="noopener">LinkedIn ↗</a>
+</div></div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Bibek Kushwaha</span><span>Built with curiosity and a love for learning.</span></div></footer>
+
+<script>
+(() => {
+  const cards = document.querySelectorAll('.project');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    cards.forEach(card => observer.observe(card));
+  } else {
+    cards.forEach(card => card.classList.add('is-visible'));
+  }
+
+  const status = document.getElementById('github-status');
+  const grid = document.getElementById('repo-grid');
+  const username = 'bibekkushwaha71';
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  }[char]));
+
+  fetch(`https://api.github.com/users/${username}/repos?sort=updated&per_page=6`, {
+    headers: { 'Accept': 'application/vnd.github+json' }
+  })
+  .then(response => {
+    if (!response.ok) throw new Error('GitHub API response was not available');
+    return response.json();
+  })
+  .then(repos => {
+    const publicRepos = repos.filter(repo => !repo.fork);
+    status.innerHTML = `<strong>Live data</strong> · ${publicRepos.length} recently updated public repositories`;
+    if (!publicRepos.length) {
+      grid.innerHTML = '<div class="repo-empty">No public repositories found yet. Visit my GitHub profile to see my work.</div>';
+      return;
+    }
+    grid.innerHTML = publicRepos.map(repo => `
+      <article class="repo-card">
+        <h3>${esc(repo.name)}</h3>
+        <p>${esc(repo.description || 'No description added yet.')}</p>
+        <div class="repo-meta">
+          <span>★ ${Number(repo.stargazers_count || 0)}</span>
+          <span>⑂ ${Number(repo.forks_count || 0)} forks</span>
+          <span>${esc(repo.language || 'Other')}</span>
+        </div>
+        <a class="repo-link" href="${esc(repo.html_url)}" target="_blank" rel="noopener">Open repository ↗</a>
+      </article>
+    `).join('');
+  })
+  .catch(() => {
+    status.textContent = 'GitHub preview unavailable right now — profile link is still available.';
+    grid.innerHTML = '<div class="repo-empty">Could not load repositories. Please use the GitHub profile link above.</div>';
+  });
+})();
+</script>
+
+</body>
+</html>
